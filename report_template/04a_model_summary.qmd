@@ -2,7 +2,8 @@
 
 ## History of modeling approaches
 
-Refer to the most recent full assessment for additional information.
+This section is not required for an update assessment; please refer to the most recent benchmark
+assessment (Taylor et al. 2023) for information.
 
 ## Responses to SSC Groundfish Subcommittee requests
 
@@ -13,9 +14,7 @@ To be completed after review.
 
 ### Model Changes from the Last Assessment
 
-<!-- Description of new modeling approaches and changes made from the last assessment, with rationale. This should include bridging analyses that highlight the data and model changes that were most influential with respect to changes between the assessment being reviewed and the most recent adopted assessment. 
-
-KLO: The TOR says this is not required for updates. I am doubtful the SSC will be ok with that. -->
+<!-- Description of new modeling approaches and changes made from the last assessment, with rationale. This should include bridging analyses that highlight the data and model changes that were most influential with respect to changes between the assessment being reviewed and the most recent adopted assessment. -->
 
 
 ### Modeling Platform and Structure
@@ -29,4 +28,5 @@ KLO: The TOR says this is not required for updates. I am doubtful the SSC will b
 
 ### Key Assumptions and Structural Choices
 
-Refer to the most recent full assessment for additional information.
+This section is not required for an update assessment; please refer to the most recent benchmark
+assessment (Taylor et al. 2023) for information.

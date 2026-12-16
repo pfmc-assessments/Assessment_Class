@@ -1,8 +1,8 @@
 ---
-title: 'Status of  SPECIES off the U.S. West Coast in 2025'
+title: 'Status of  petrale sole off the U.S. West Coast in 2027'
 author:
 # add authors in order
-  - name: 'Kiva L. Oken'
+  - name: 'Author'
     affiliations:
       - name: 'NOAA Fisheries Northwest Fisheries Science Center'
         address: '2725 Montlake Boulevard East'
@@ -24,7 +24,7 @@ format:
     include-in-header:
       - 'support_files/in-header.tex'
       - 'support_files/pfmc.tex'
-      - text: '\lohead{SPECIES assessment 2025}'
+      - text: '\lohead{petrale sole assessment 2027}'
     toc: true
     lof: false
     lot: false
@@ -33,11 +33,11 @@ format:
       - bottom=1in
       - right=1in
       - left=1in
-output-file: 'SPECIES_SAR_2025' 
+output-file: 'Petrale_SAR_2027' 
 params:
    office: 'NWFSC'
-   species: 'COMMON NAME'
-   spp_latin: 'LATIN NAME'
+   species: 'petrale sole'
+   spp_latin: 'Eopsetta jordani'
    region: 'U.S. West Coast'
 bibliography: 
 -  asar_references.bib 
@@ -140,7 +140,7 @@ R0 <- output |>
 
 Please cite this publication as: 
 
-AUTHORS. (2025) Status of  SPECIES off the U.S. West Coast in 2025. Pacific Fishery Management Council. [XX] p.
+AUTHORS. (2027) Status of  petrale sole off the U.S. West Coast in 2025. Pacific Fishery Management Council. [XX] p.
 
 {{< pagebreak >}} 
 

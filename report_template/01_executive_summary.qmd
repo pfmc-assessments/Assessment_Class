@@ -6,8 +6,6 @@ It currently makes them as csv files.
 sa4ss::es_table_tex will convert them to text files formatted as LaTeX tables if you prefer.
 -->
 
-Checking to see if this works \gls{s-tri}
-
 ## Stock{-}
 
 ## Catches{-}
