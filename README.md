@@ -60,33 +60,31 @@ Upon successful completion of the course, students will be able to:
 | **Week** | **Topics**                                                                                                                             |
 |------------|-----------------------------------------------------------|
 | 1        | Class overview and an introduction                                                                                                     |
-|          | Overview of stock assessment process, PFMC website                                                                                     |
+|          | Overview of stock assessment process on the U.S. West Coast, update assessment TORs                                                    |
 |          | Introduction to git/github and class resources                                                                                         |
-|          | Overview of data sources,non-disclosure forms, data preparation tasks for update assessments                                           |
-|          | Review update assessment TORs                                                                                                          |
-| 2        | Population modeling and assumptions, Integrated analysis,                                                                              |
+|          | Overview of data sources, data preparation tasks for update assessments                                                                |
+| 2        | Integrated analysis                                                                                                                    |
 |          | SS3 introduction, overview of SS3 input files                                                                                          |
 |          | Working with SS3 input files: formatting, processing and debugging                                                                     |
 |          | R4SS                                                                                                                                   |
-| 3        | Introduction to FIMS                                                                                                                   |
-|          | Overview of FIMS current and future features, FIMS resources                                                                           |
-| 4        | WCGBTS/triennial survey background and index standardization                                                                           |
-|          | Survey compositional data                                                                                                              |
-|          | WCGBTS compositional data preparation, overview of nwfscSurvey code                                                                    |
-| 5        | Fishery landings, PacFIN overview                                                                                                      |
-|          | Fishery discards, WCGOP overview                                                                                                       |
-| 6        | Fishery retained and discarded ages and lengths                                                                                        |
+| 3        | Fishery landings, PacFIN overview                                                                                                      |
 |          | PacFIN biological data processing and preparation using pacfintools                                                                    |
-| 7        | Biological data and parameters estimated outside the model – Weight-Length, Maturity, Fecundity, Sex Ratios, Ageing precision and bias |
-|          | Recruitment index based on oceanographic data                                                                                          |
-| 8        | Modeling parameters                                                                                                                    |
-|          | Natural mortality and growth                                                                                                           |
+| 4        | WCGBTS/triennial survey background and index standardization                                                                           |
+|          | WCGBTS compositional data preparation, overview of nwfscSurvey code                                                                    |
+| 5        | Fishery discards, WCGOP overview                                                                                                       |
+|          | Fishery discard biological data                                                                                                        |
+| 6        | Modeling parameters                                                                                                                    |
+|          | Biological data and parameters estimated outside the model – Weight-Length, Maturity, Fecundity, Sex Ratios, Ageing precision and bias |
+| 7        | Natural mortality and growth                                                                                                           |
+|          | Catchability and selectivity                                                                                                           |
+| 8        | Recruitment settings (stock-recruit, recdevs, sigmaR, bias adjustment)                                                                 |
 |          | Initial conditions and fishing mortality                                                                                               |
-|          | Recruitment, catchability and selectivity                                                                                              |
-| 9        | Finalize data preparation                                                                                                              |
 |          | Data weighting                                                                                                                         |
-| 10       |  Formulate a proposed base model                                                                                                       |
-| Final week    | Present proposed base model in SS3, and FIMS parallel model                                                                       |
+| 9        | Recruitment index based on oceanographic data                                                                                          |
+|          | Finalize data preparation                                                                                                              |
+| 10       | PRE-ASSESSMENT WORKSHOP (March 12, 2027)                                                                                               |
+| Final week    | Formulate a proposed base model                                                                                                   |
+|          | Introduction to FIMS                                                                                                                   |
 
 ## FISH 577: Applied Stock Assessment II
 
