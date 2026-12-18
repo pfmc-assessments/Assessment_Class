@@ -1,0 +1,35 @@
+# Executive Summary {#sec-exec-sum}
+
+<!--- Where possible, the executive summary should paraphrase the shared content of the body of the report to minimize redundancy.--->
+
+<!-- Multiple figures and tables designed for the executive summary are in development in stockplotr. Please see this GitHub issue to learn which figures/tables are ready for generation and inclusion in your report: https://github.com/nmfs-ost/asar/issues/404. -->
+
+## Stock{-}
+
+## Catches{-}
+
+## Data and Assessment{-}
+
+## Stock biomass and dynamics{-}
+
+## Recruitment{-}
+
+## Exploitation status{-}
+
+## Ecosystem considerations{-}
+
+## Reference points{-}
+
+## Management performance{-}
+
+## Unresolved problems and major uncertainties{-}
+
+## Harvest projections{-}
+
+## Decision table{-}
+
+## Scientific uncertainty{-}
+
+## Research and data needs{-}
+
+## Rebuilding projections{-}

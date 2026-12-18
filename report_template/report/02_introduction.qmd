@@ -1,6 +1,13 @@
-# Introduction
+# Introduction {#sec-intro}
+
+## Scientific name, distribution, choice of stock structure
 
 <!-- Scientific name, distribution, the basis for the choice of stock structure, including regional differences in life history or other biological characteristics that should form the basis of management units.  -->
+
+## A map showing the scope of the assessment
+
+This section is not required for an update assessment; please refer to the most recent benchmark
+assessment (Taylor et al. 2023) for information.
 
 ## Life History
 
@@ -12,12 +19,12 @@ assessment (Taylor et al. 2023) for information.
 This section is not required for an update assessment; please refer to the most recent benchmark
 assessment (Taylor et al. 2023) for information.
 
-## Fishery description
+## Historical and Current Fishery Information
 
 This section is not required for an update assessment; please refer to the most recent benchmark
 assessment (Taylor et al. 2023) for information.
 
-## Management History
+## Summary of management history
 
 This section is not required for an update assessment; please refer to the most recent benchmark
 assessment (Taylor et al. 2023) for information.

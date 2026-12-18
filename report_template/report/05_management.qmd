@@ -8,6 +8,10 @@
 <!-- 4. Reference points based on MSY (if estimated) (spawning biomass and/or output, SPR, exploitation rate, equilibrium yield).  -->
 <!-- 5. Equilibrium yield curve showing various BMSY proxies.   -->
 
+## Unresolved Problems and Major Uncertainties
+
+<!-- Describe any special issues (e.g., unbalanced or questionable data, missing survey data) that complicate scientific assessment, questions about the best model scenario. -->
+
 ## Harvest Projections and Decision Tables
 
 ## Evaluation of Scientific Uncertainty

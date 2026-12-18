@@ -1,4 +1,4 @@
-# Data
+# Data {#sec-data}
 
 <!--- Provide temporal and spatial resolutions or sample size where appropriate for each of the subsections, below.--->
 
@@ -8,15 +8,9 @@
 
 ### Landings
 
-
 ### Discards
 
-
-### Biological data
-
-
-### Abundance indices
-
+### Fishery Length and Age Data
 
 ## Fishery-independent data
 
@@ -26,6 +20,10 @@ Fishery-independent data: Description of surveys used in the assessment, descrip
 For pre-written descriptions of our main surveys, go here: https://github.com/pfmc-assessments/sa4ss/tree/main/inst/rmarkdown/templates/sa/skeleton
 And copy the text from the files 21s-tri.Rmd and 21s-wcgbts.Rmd
 -->
+
+### Abundance indices
+
+### Length and age compositions
 
 ## Biological Parameters
 

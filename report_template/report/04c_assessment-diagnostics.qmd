@@ -17,12 +17,10 @@ If possible, ranges depicting uncertainty should include at least three runs: (a
 
 <!-- Retrospective analysis, where the model is fitted to a series of shortened input data sets, with the most recent years of input data being dropped.  -->
  
+### Historical Analysis
+ 
 <!-- Historical analysis (plot of actual estimates from current and previous assessments).  -->
 
 ### Likelihood Profiles
 
 <!-- Evaluation of model parameters. Likelihood profile for the base model over key parameters (typically natural morality, stock-recruit steepness, and equilibrium recruitment, or R0). The profile should indicate all likelihood values for individual components (e.g., indices by survey, compositional data for each type and fleet).   -->
-
-## Unresolved Problems and Major Uncertainties
-
-<!-- Describe any special issues (e.g., unbalanced or questionable data, missing survey data) that complicate scientific assessment, questions about the best model scenario. -->
