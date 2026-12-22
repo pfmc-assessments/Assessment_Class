@@ -67,10 +67,10 @@ Upon successful completion of the course, students will be able to:
 |          | SS3 introduction, overview of SS3 input files                                                                                          |
 |          | Working with SS3 input files: formatting, processing and debugging                                                                     |
 |          | R4SS                                                                                                                                   |
-| 3        | Fishery landings, PacFIN overview                                                                                                      |
+| 3        | WCGBTS/triennial survey background and index standardization                                                                           |
+|          | WCGBTS composition data preparation, overview of nwfscSurvey code                                                                    |
+| 4        | Fishery landings, PacFIN overview                                                                                                      |
 |          | PacFIN biological data processing and preparation using pacfintools                                                                    |
-| 4        | WCGBTS/triennial survey background and index standardization                                                                           |
-|          | WCGBTS compositional data preparation, overview of nwfscSurvey code                                                                    |
 | 5        | Fishery discards, WCGOP overview                                                                                                       |
 |          | Fishery discard biological data                                                                                                        |
 | 6        | Modeling parameters                                                                                                                    |
